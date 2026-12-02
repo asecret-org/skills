@@ -1,6 +1,6 @@
 {
   "name": "asecret",
-  "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aSecret server.",
+  "description": "Agents use your secrets without seeing them. Keep API keys and passwords encrypted, hand one to a command without reading it, and ask your user for a private detail they keep, then learn only the outcome.",
   "owner": {
     "name": "aSecret, part of aGroup",
     "url": "https://asecret.sh/"
@@ -9,7 +9,7 @@
     {
       "name": "asecret",
       "source": "./",
-      "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aSecret server."
+      "description": "Agents use your secrets without seeing them. Keep API keys and passwords encrypted, hand one to a command without reading it, and ask your user for a private detail they keep, then learn only the outcome."
     }
   ]
 }

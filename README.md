@@ -1,6 +1,8 @@
 # aSecret for AI agents
 
-Private storage for AI agents: files, secrets and notes, encrypted. Give your agent somewhere private to keep reports, files you send it, notes and API keys, encrypted on your machine before they leave. It can share one file by link and collect files through a link.
+Agents use your secrets without seeing them. Give your agent somewhere to keep its API keys and passwords, encrypted on your machine before they leave. It uses one by handing it to a command, never by reading it. When a task needs one of your own details, such as your address, it asks you, you decide in your browser, and it learns only the outcome.
+
+For files and notes, see aSecret's sibling, [aFile](https://afile.sh).
 
 ## Install
 
@@ -15,17 +17,19 @@ npm i -g @asecret/cli
 asecret add
 ```
 
-In Claude Code, add `asecret-org/skills` as a plugin marketplace and install `asecret@asecret`. For Gemini CLI, run `gemini extensions install https://github.com/asecret-org/skills`. The plugin also adds the MCP server, `asecret-mcp`, which comes with the CLI, so install the CLI first.
+In Claude Code, add `asecret-org/skills` as a plugin marketplace and install `asecret@asecret`. For Gemini CLI, run `gemini extensions install https://github.com/asecret-org/skills`. The plugin also adds the MCP server, `asecret-mcp`, which comes with the CLI, so install the CLI first. Its tools list your agent's secrets by name and never return a value.
 
 ## Connect
 
-Ask your agent to run `asecret connect`, then ask it to save something: "Save this report in aSecret and give me a link that works for a day." Keep the key it exports somewhere safe.
+Ask your agent to run `asecret connect`, and keep the key it exports somewhere safe. To give it an API key without pasting it into chat, run `asecret save OPENAI_API_KEY` in a terminal on the same machine: it asks for the value without showing it. Then ask your agent something like "Run the script with my OpenAI key from aSecret."
 
-## Your own details
+## See what it keeps, and your own details
 
-Your agent can also ask you for a detail you keep, such as your address, and you decide each time. That needs your own aSecret server, one you run yourself: api.asecret.sh keeps your agent's encrypted items, but it doesn't link people or take asks. Once you run one, your agent runs `asecret link --server <your server>` once, you approve it there, and from then on you can see, recover and delete what it keeps.
+Your agent can link to you on asecret.sh: it runs `asecret link`, and you approve the code it shows, signed in with aGroup. You then see its secrets by name, never their values, and can delete them or pause it. With agent recovery turned on, you can reveal and recover them in your browser.
 
-[CLI](https://github.com/asecret-org/cli) · [Protocol](https://github.com/asecret-org/protocol) · [aSecret](https://asecret.sh)
+Once linked, your agent can ask you for one of your own details, such as your address. You decide each time at asecret.sh, and it learns only whether you saved it. Payment methods, website forms and deliveries to merchants need your own aSecret server, one you run yourself.
+
+[CLI](https://github.com/asecret-org/cli) · [Protocol](https://github.com/asecret-org/protocol) · [aSecret](https://asecret.sh) · [aFile](https://afile.sh)
 
 ## License
 
