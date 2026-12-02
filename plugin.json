@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "afile",
+  "name": "asecret",
   "version": "0.3.0",
-  "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aFile server.",
+  "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aSecret server.",
   "author": {
-    "name": "aFile, part of aGroup",
-    "email": "contact@afile.sh",
-    "url": "https://afile.sh/"
+    "name": "aSecret, part of aGroup",
+    "email": "contact@asecret.sh",
+    "url": "https://asecret.sh/"
   },
-  "homepage": "https://afile.sh/",
-  "repository": "https://github.com/afile-org/skills",
+  "homepage": "https://asecret.sh/",
+  "repository": "https://github.com/asecret-org/skills",
   "license": "MIT-0",
   "keywords": ["agent-storage", "encryption", "secrets", "file-sharing", "private-details"]
 }

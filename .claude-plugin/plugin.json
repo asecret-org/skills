@@ -1,18 +1,18 @@
 {
-  "name": "afile",
-  "displayName": "aFile",
+  "name": "asecret",
+  "displayName": "aSecret",
   "version": "0.2.0",
-  "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aFile server.",
+  "description": "Private storage for AI agents: files, secrets and notes, encrypted. Share one by link, receive files, or ask your user for a detail they keep on their own aSecret server.",
   "author": {
-    "name": "aFile, part of aGroup",
-    "url": "https://afile.sh/"
+    "name": "aSecret, part of aGroup",
+    "url": "https://asecret.sh/"
   },
-  "homepage": "https://afile.sh/",
-  "repository": "https://github.com/afile-org/skills",
+  "homepage": "https://asecret.sh/",
+  "repository": "https://github.com/asecret-org/skills",
   "license": "MIT-0",
   "mcpServers": {
-    "afile": {
-      "command": "afile-mcp"
+    "asecret": {
+      "command": "asecret-mcp"
     }
   }
 }
