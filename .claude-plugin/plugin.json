@@ -1,8 +1,8 @@
 {
   "name": "asecret",
   "displayName": "aSecret",
-  "version": "0.1.0",
-  "description": "Agents use your secrets without seeing them. Keep API keys and passwords encrypted, hand one to a command without reading it, and ask your user for a private detail they keep, then learn only the outcome.",
+  "version": "0.2.0",
+  "description": "Agents use your secrets without seeing them. Keep API keys and passwords encrypted, hand one to a command without reading it, and ask your user for a detail, such as their address, to use in a command, never in the chat.",
   "author": {
     "name": "aSecret, part of aGroup",
     "url": "https://asecret.sh/"

@@ -1,8 +1,8 @@
 # aSecret for AI agents
 
-Agents use your secrets without seeing them. Give your agent somewhere to keep its API keys and passwords, encrypted on your machine before they leave. It uses one by handing it to a command, never by reading it. When a task needs one of your own details, such as your address, it asks you, you decide in your browser, and it learns only the outcome.
+Agents use your secrets without seeing them. Give your agent somewhere to keep its API keys and passwords, encrypted on your machine before they leave. It uses one by handing it to a command, never by reading it. When a task needs one of your own details, such as your address for a checkout form, it asks you, you choose in your browser, and the detail reaches its command, never the chat.
 
-For files and notes, see aSecret's sibling, [aFile](https://afile.sh).
+For an agent's own files, see aSecret's sibling, [aFile](https://afile.sh).
 
 ## Install
 
@@ -25,9 +25,9 @@ Ask your agent to run `asecret connect`, and keep the key it exports somewhere s
 
 ## See what it keeps, and your own details
 
-Your agent can link to you on asecret.sh: it runs `asecret link`, and you approve the code it shows, signed in with aGroup. You then see its secrets by name, never their values, and can delete them or pause it. With agent recovery turned on, you can reveal and recover them in your browser.
+Your agent can link to you on asecret.sh: it runs `asecret link`, and you approve the code it shows, signed in with aGroup. You then see the agent by its name and how many secrets it keeps, and can delete them, pause it, unlink it or erase it. The secrets' names and values are encrypted with the agent's key, so to see the names and reveal or recover the values, turn on agent recovery at asecret.sh/recovery, with one click.
 
-Once linked, your agent can ask you for one of your own details, such as your address. You decide each time at asecret.sh, and it learns only whether you saved it. Payment methods, website forms and deliveries to merchants need your own aSecret server, one you run yourself.
+Your agent can ask to use one of your details, such as your address or email, with `asecret ask postal_address --use`. You choose which one to share at asecret.sh. It's encrypted for that agent alone and kept as one of its secrets, which you can delete on the agent's page. If it isn't linked yet, the same address links it first. Once linked, it can also ask you to save a detail in aSecret, and then learns only whether you did. Payment methods and deliveries to merchants need your own aSecret server, one you run yourself.
 
 [CLI](https://github.com/asecret-org/cli) · [Protocol](https://github.com/asecret-org/protocol) · [aSecret](https://asecret.sh) · [aFile](https://afile.sh)
 
